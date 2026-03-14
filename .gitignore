@@ -1,0 +1,38 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python caches and virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local tool and browser state
+.codex_deps/
+edge-profile/
+
+# Excel and Office temp files
+~$*.xlsx
+~$*.xlsm
+*.tmp.xlsx
+
+# Working backups and scratch copies
+*.bak
+*.backup
+*.orig
+*.rej
+
+# Generated project output
+projects/*/output/
+
+# Optional local-only work areas
+tmp/
+temp/
+scratch/
+out/
+dist/

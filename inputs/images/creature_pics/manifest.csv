@@ -1,0 +1,81 @@
+number,card_name,gallery_name,filename,source_file,source_url
+1,Cleric of Order,Cleric of Order,01_Cleric_of_Order.jpg,Cleric_of_Order_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Cleric_of_Order_tn.jpg
+2,Cleric of Yondalla,Cleric of Yondalla,02_Cleric_of_Yondalla.jpg,Cleric_of_Yondalla_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Cleric_of_Yondalla_tn.jpg
+3,Dwarf Axefighter,Dwarf Axefighter,03_Dwarf_Axefighter.jpg,Dwarf_Axefighter_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Dwarf_Axefighter_tn.jpg
+4,"Ember, Human Monk",Ember,04_Ember_Human_Monk.jpg,Ember_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Ember_tn.jpg
+5,Evoker’s Apprentice,Evoker's Apprentice,05_Evokers_Apprentice.jpg,Evokers_Apprentice_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Evokers_Apprentice_tn.jpg
+6,Halfling Veteran,Halfling Veteran,06_Halfling_Veteran.jpg,Halfling_Veteran_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Halfling_Veteran_tn.jpg
+7,Hound Archon,Hound Archon,07_Hound_Archon.jpg,Hound_Archon_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Hound_Archon_tn.jpg
+8,Human Commoner,Human Commoner,08_Human_Commoner.jpg,Human_Commoner_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Commoner_tn.jpg
+9,Large Earth Elemental,Earth Elemental,09_Large_Earth_Elemental.jpg,Earth_Elemental_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Earth_Elemental_tn.jpg
+10,Man-at-Arms,Man at Arms,10_Man_at_Arms.jpg,Man_at_Arms_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Man_at_Arms_tn.jpg
+11,Sun Soul Initiate,Sun Soul Initiate,11_Sun_Soul_Initiate.jpg,Sun_Soul_Initiate_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Sun_Soul_Initiate_tn.jpg
+12,Sword of Heironeous,Sword of Heironeous,12_Sword_of_Heironeous.jpg,Sword_of_Heironeous_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Sword_of_Heironeous_tn.jpg
+13,"Tordek, Dwarf Fighter",Tordek,13_Tordek_Dwarf_Fighter.jpg,Tordek_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Tordek_tn.jpg
+14,"Jozan, Cleric of Pelor",Jozan,14_Jozan_Cleric_of_Pelor.jpg,Jozan_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Jozan_tn.jpg
+15,Arcane Archer,Arcane Archer,15_Arcane_Archer.jpg,Arcane_Archer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Arcane_Archer_tn.jpg
+16,Axe Sister,Axe Sister,16_Axe_Sister.jpg,axe_sister_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/axe_sister_tn.jpg
+17,Centaur,Centaur,17_Centaur.jpg,Centaur_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Centaur_tn.jpg
+18,Cleric of Corellon Larethian,Cleric of CorellonLarethian,18_Cleric_of_Corellon_Larethian.jpg,Cleric_of_Corellon_Larethian_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Cleric_of_Corellon_Larethian_tn.jpg
+19,Crested Felldrake,Crested Felldrake,19_Crested_Felldrake.jpg,Crested_Felldrake_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Crested_Felldrake_tn.jpg
+20,"Devis, Half-Elf Bard",Devis,20_Devis_Half_Elf_Bard.jpg,Devis_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Devis_tn.jpg
+21,Elf Archer,Elf Archer,21_Elf_Archer.jpg,Elf_Archer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Elf_Archer_tn.jpg
+22,Elf Pyromancer,Elf Pyromancer,22_Elf_Pyromancer.jpg,Elf_Pyromancer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Elf_Pyromancer_tn.jpg
+23,Elf Ranger,Elf Ranger,23_Elf_Ranger.jpg,Elf_Ranger_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Elf_Ranger_tn.jpg
+24,Gnome Recruit,Gnome Recruit,24_Gnome_Recruit.jpg,Gnome_Recruit_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Gnome_Recruit_tn.jpg
+25,Human Wanderer,Human Wanderer,25_Human_Wanderer.jpg,Human_Wanderer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Wanderer_tn.jpg
+26,"Krusk, Half-Orc Barbarian",Krusk,26_Krusk_Half_Orc_Barbarian.jpg,Krusk_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Krusk_tn.jpg
+27,"Lidda, Halfling Rogue",Lidda,27_Lidda_Halfling_Rogue.jpg,Lidda_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Lidda_tn.jpg
+28,"Nebin, Gnome Illusionist",Nebbin,28_Nebin_Gnome_Illusionist.jpg,Nebbin_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Nebbin_tn.jpg
+29,"Vadania, Half-Elf Druid",Vadania,29_Vadania_Half_Elf_Druid.jpg,Vadania_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Vadania_tn.jpg
+30,Wild Elf Barbarian,Wild Elf Barbarian,30_Wild_Elf_Barbarian.jpg,Wild_Elf_Barbarian_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wild_Elf_Barbarian_tn.jpg
+31,Wood Elf Skirmisher,Wood Elf Skirmisher,31_Wood_Elf_Skirmisher.jpg,Wood_Elf_Skirmisher_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wood_Elf_Skirmisher_tn.jpg
+32,Azer Raider,Azer Raider,32_Azer_Raider.jpg,Azer_Raider_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Azer_Raider_tn.jpg
+33,Half-Orc Monk,Half Orc Monk,33_Half_Orc_Monk.jpg,Half_Orc_Monk_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Half_Orc_Monk_tn.jpg
+34,Dire Boar,Dire Boar,34_Dire_Boar.jpg,Dire_Boar_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Dire_Boar_tn.jpg
+35,Lizardfolk,Lizardfolk,35_Lizardfolk.jpg,Lizardfolk_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Lizardfolk_tn.jpg
+36,Shambling Mound,Shambling Mound,36_Shambling_Mound.jpg,Shambling_Mound_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Shambling_Mound_tn.jpg
+37,Wolf,Wolf,37_Wolf.jpg,Wolf_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wolf_tn.jpg
+38,Thri-Kreen Ranger,Thri-kreen Ranger,38_Thri_Kreen_Ranger.jpg,Thri_kreen_Ranger_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Thri_kreen_Ranger_tn.jpg
+39,Barghest,Barghest,39_Barghest.jpg,Barghest_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Barghest_tn.jpg
+40,Bearded Devil,Bearded Devil,40_Bearded_Devil.jpg,Bearded_Devil_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Bearded_Devil_tn.jpg
+41,Displacer Beast,Displacer Beast,41_Displacer_Beast.jpg,Displacer_Beast_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Displacer_Beast_tn.jpg
+42,Goblin Sneak,Goblin Sneak,42_Goblin_Sneak.jpg,Goblin_Sneak_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Goblin_Sneak_tn.jpg
+43,Half-Orc Fighter,Half Orc Fighter,43_Half_Orc_Fighter.jpg,Half_Orc_Fighter_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Half_Orc_Fighter_tn.jpg
+44,Hell Hound,Hellhound,44_Hell_Hound.jpg,Hellhound_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Hellhound_tn.jpg
+45,Human Blackguard,Human Blackguard,45_Human_Blackguard.jpg,Human_Blackguard_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Blackguard_tn.jpg
+46,Human Executioner,Human Executioner,46_Human_Executioner.jpg,Human_Executioner_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Executioner_tn.jpg
+47,Human Thug,Human Thug,47_Human_Thug.jpg,Human_Thug_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Thug_tn.jpg
+48,Kobold Warrior,Kobold Warrior,48_Kobold_Warrior.jpg,Kobold_Warrior_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Kobold_Warrior_tn.jpg
+49,Medusa,Medusa,49_Medusa.jpg,Medusa_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Medusa_tn.jpg
+50,Mind Flayer,Mind Flayer,50_Mind_Flayer.jpg,mind_flayer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/mind_flayer_tn.jpg
+51,Mummy,Mummy,51_Mummy.jpg,Mummy_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Mummy_tn.jpg
+52,Wight,Wight,52_Wight.jpg,Wight_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wight_tn.jpg
+53,Wraith,Wraith,53_Wraith.jpg,Wraith_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wraith_tn.jpg
+54,Owlbear,Owlbear,54_Owlbear.jpg,Owlbear_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Owlbear_tn.jpg
+55,Skeleton,Skeleton,55_Skeleton.jpg,Human_Warrior_Skeleton_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Warrior_Skeleton_tn.jpg
+56,Troglodyte Zombie,Troglodyte Zombie,56_Troglodyte_Zombie.jpg,Troglodyte_Zombie_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Troglodyte_Zombie_tn.jpg
+57,Wolf Skeleton,Wolf Skeleton,57_Wolf_Skeleton.jpg,Wolf_Skeleton_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Wolf_Skeleton_tn.jpg
+58,Zombie,Zombie,58_Zombie.jpg,Zombie_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Zombie_tn.jpg
+59,Cleric of Gruumsh,Cleric of Gruumsh,59_Cleric_of_Gruumsh.jpg,Cleric_of_Gruumsh_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Cleric_of_Gruumsh_tn.jpg
+60,Drow Archer,Drow Archer,60_Drow_Archer.jpg,Drow_Archer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Drow_Archer_tn.jpg
+61,Drow Cleric of Lolth,Drow Cleric of Lolth,61_Drow_Cleric_of_Lolth.jpg,Drow_Cleric_of_Lolth_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Drow_Cleric_of_Lolth_tn.jpg
+62,Drow Fighter,Drow Fighter,62_Drow_Fighter.jpg,Drow_Fighter_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Drow_Fighter_tn.jpg
+63,Ghoul,Ghoul,63_Ghoul.jpg,Ghoul_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Ghoul_tn.jpg
+64,Gnoll,Gnoll,64_Gnoll.jpg,Gnoll_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Gnoll_tn.jpg
+65,Half-Orc Assassin,Half Orc Assassin,65_Half_Orc_Assassin.jpg,Half_Orc_Assassin_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Half_Orc_Assassin_tn.jpg
+66,Human Bandit,Human Bandit,66_Human_Bandit.jpg,Human_Bandit_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Human_Bandit_tn.jpg
+67,Hyena,Hyena,67_Hyena.jpg,Hyena_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Hyena_tn.jpg
+68,Kuo-Toa,Kua-Toa,68_Kuo_Toa.jpg,Kua_Toa_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Kua_Toa_tn.jpg
+69,Large Fire Elemental,Fire Elemental,69_Large_Fire_Elemental.jpg,Fire_Elemental_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Fire_Elemental_tn.jpg
+70,Minotaur,Minotaur,70_Minotaur.jpg,Minotaur_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Minotaur_tn.jpg
+71,Ogre,Ogre,71_Ogre.jpg,Ogre_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Ogre_tn.jpg
+72,Orc Archer,Orc Archer,72_Orc_Archer.jpg,Orc_Archer_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Orc_Archer_tn.jpg
+73,Orc Berserker,Orc Berserker,73_Orc_Berserker.jpg,Orc_Berserker_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Orc_Berserker_tn.jpg
+74,Orc Spearfighter,Orc Spearfighter,74_Orc_Spearfighter.jpg,Orc_Spearfighter_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Orc_Spearfighter_tn.jpg
+75,Orc Warrior,Orc Warrior,75_Orc_Warrior.jpg,Orc_Warrior_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Orc_Warrior_tn.jpg
+76,Tiefling Captain,Tiefling Captain,76_Tiefling_Captain.jpg,Tiefling_Captain_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Tiefling_Captain_tn.jpg
+77,Troll,Troll,77_Troll.jpg,Troll_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Troll_tn.jpg
+78,Umber Hulk,Umber Hulk,78_Umber_Hulk.jpg,Umber_Hulk_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Umber_Hulk_tn.jpg
+79,Werewolf,Werewolf,79_Werewolf.jpg,Werewolf_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Werewolf_tn.jpg
+80,Worg,Worg,80_Worg.jpg,Worg_tn.jpg,https://web.archive.org/web/20040203110820im_/http://www.wizards.com/dnd/images/dnd_minis/Worg_tn.jpg
